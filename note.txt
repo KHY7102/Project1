@@ -1,3 +1,8 @@
 git init
 git remote add origin url
 git remote show origin
+
+git status
+git add .
+git commit -m "message"
+git push -u origin main/master/branchname
